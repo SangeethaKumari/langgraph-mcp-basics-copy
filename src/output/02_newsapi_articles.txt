@@ -1,0 +1,39 @@
+- Title: Zero-shot performance analysis of large language models in sumrate maximization
+  Source: Plos.org
+  Date: 2025-08-04T14:00:00Z
+  Summary: Large language models have revolutionized the field of natural language processing and are now becoming a one-stop solution to various tasks. In the field of Networking, LLMs can also play a major role when it comes to resource optimization and sharing. While…
+
+- Title: Dave Vellante’s Breaking Analysis: The complete collection
+  Source: SiliconANGLE News
+  Date: 2025-08-02T10:33:12Z
+  Summary: Breaking Analysis is a weekly editorial program combining knowledge from SiliconANGLE’s theCUBE with spending data from Enterprise Technology Research. Branded as theCUBE Insights, Powered by ETR, the program is our opportunity to share independent, unfiltere…
+
+- Title: ChatGPT: Everything you need to know about the AI chatbot
+  Source: TechCrunch
+  Date: 2025-07-31T14:53:51Z
+  Summary: Here's a ChatGPT guide to help understand Open AI's viral text-generating system. We outline the most recent updates and answer your FAQs.
+
+- Title: PairReg: A method for enhancing the learning of molecular structure representation in equivariant graph neural networks
+  Source: Plos.org
+  Date: 2025-07-31T14:00:00Z
+  Summary: The 3D structure of molecules contains a wealth of important information, but traditional 3DCNN-based methods fail to adequately address the transformations of rigid motions (rotation, translation, and mapping). Equivariant graph neural networks (EGNNs) emerg…
+
+- Title: Differentiation of COVID-19 from other types of viral pneumonia and severity scoring on baseline chest radiographs: Comparison of deep learning with multi-reader evaluation
+  Source: Plos.org
+  Date: 2025-07-29T14:00:00Z
+  Summary: Chest X-ray (CXR) imaging plays a pivotal role in the diagnosis and prognosis of viral pneumonia. However, distinguishing COVID-19 CXRs from other viral infections remains challenging due to highly similar radiographic features. Most existing deep learning (D…
+
+- Title: Dave Vellante’s Breaking Analysis: The complete collection
+  Source: SiliconANGLE News
+  Date: 2025-07-24T10:33:12Z
+  Summary: Breaking Analysis is a weekly editorial program combining knowledge from SiliconANGLE’s theCUBE with spending data from Enterprise Technology Research. Branded as theCUBE Insights, Powered by ETR, the program is our opportunity to share independent, unfiltere…
+
+- Title: Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation
+  Source: Plos.org
+  Date: 2025-07-23T14:00:00Z
+  Summary: Reconstructing sounds from fMRI data has been challenging due to its limited temporal resolution. This study develops method based on a deep neural network that facilitates the reconstruction of perceptually accurate sound from fMRI data, offering insights in…
+
+- Title: Physically-constrained evapotranspiration models with machine learning parameterization outperform pure machine learning: Critical role of domain knowledge
+  Source: Plos.org
+  Date: 2025-07-23T14:00:00Z
+  Summary: Physics-informed machine learning techniques have emerged to tackle challenges inherent in pure machine learning (ML) approaches. One such technique, the hybrid approach, has been introduced to estimate terrestrial evapotranspiration (ET), a crucial variable …

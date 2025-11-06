@@ -1,0 +1,31 @@
+- Title: Deep reinforcement learning-based mechanism to improve ...
+  URL: https://www.nature.com/articles/s41598-025-14111-y
+  Content: DRL models, especially those based on Deep Q-Networks (DQNs), can treat energy as a continuous variable, enabling finer resolution in decision-making and more
+
+- Title: Re-optimization of a deep neural network model ...
+  URL: https://arxiv.org/html/2508.00996v1
+  Content: In this paper, we continue the development of the deep neural network (DNN) model for inclusive electron–carbon scattering cross sections, initially introduced
+
+- Title: Precision forecasting for hybrid energy systems using five ...
+  URL: https://www.sciencedirect.com/science/article/pii/S0142061525004934
+  Content: To address the significant intermittency challenges inherent to renewable energy sources, we develop and evaluate multiple deep learning algorithms—specifically
+
+- Title: Explainable artificial intelligence of machine and deep ...
+  URL: https://www.sciencedirect.com/science/article/abs/pii/S1463500325001076
+  Content: Machine learning (ML) algorithms offer a promising approach to improve the predictability of wave energy resources and renewables in general (Awan et al., 2022)
+
+- Title: Foundation Models for Clean Energy Forecasting
+  URL: https://arxiv.org/html/2507.23147v1
+  Content: These large-scale models, often based on Transformer architectures, automatically learn patterns from extensive datasets using self-supervised learning,
+
+- Title: TCN-QRNN model for short term energy consumption ...
+  URL: https://www.nature.com/articles/s41598-025-14423-z
+  Content: Forecasting is critical in increasing efficiency, ensuring the reliability and stability of energy systems, and reducing operating costs. In the scope of this
+
+- Title: A Spatiotemporal Deep Learning Framework for Joint Load ...
+  URL: https://www.mdpi.com/2078-2489/16/8/662
+  Content: The spatiotemporal forecasting module is designed to perform high-precision modeling of multi-source time-series data in power systems, enabling the joint
+
+- Title: Explainable deep learning techniques for wind speed ...
+  URL: https://link.springer.com/article/10.1007/s00521-025-11433-w
+  Content: This research advances the field of environmental data science by providing: (1) a reproducible framework for wind speed prediction, (2) insights into feature

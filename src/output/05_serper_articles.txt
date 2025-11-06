@@ -1,0 +1,41 @@
+**Serper Search Results for 'the role of energy models in deep neural networks':**
+
+1. **Title:** Optimized deep neural network architectures for energy ...
+   **URL:** https://www.sciencedirect.com/science/article/pii/S2211467X25000677
+   **Summary:** Accurate time-series forecasting of energy consumption and photovoltaic (PV) production is essential for effective energy management and sustainability.
+   **Date:** 
+
+2. **Title:** [PDF] Learning Deep Energy Models
+   **URL:** https://icml.cc/2011/papers/557_icmlpaper.pdf
+   **Summary:** In this work we propose deep energy models, which use deep feedforward neural networks to model the energy landscapes that define probabilistic models.
+   **Date:** 
+
+3. **Title:** Energy in Deep Learning - Stanford University
+   **URL:** http://large.stanford.edu/courses/2021/ph240/conklin1/
+   **Summary:** In this article we will explore why deep learning is energy-hungry and understand the implications this energy appetite has for scaling networks.
+   **Date:** Dec 9, 2021
+
+4. **Title:** Energy-Based Models · Deep Learning
+   **URL:** https://atcold.github.io/NYU-DLSP20/en/week07/07-1/
+   **Summary:** Energy-based models give you way more choices in how you handle the model, way more choices of how you train it, and what objective function you use.
+   **Date:** 
+
+5. **Title:** Tutorial 8: Deep Energy-Based Generative Models
+   **URL:** https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial8/Deep_Energy_Models.html
+   **Summary:** A very common and strong application of energy-based models is out-of-distribution detection (sometimes referred to as “anomaly” detection). As more and more ...
+   **Date:** 
+
+6. **Title:** State of the art in energy consumption using deep learning models
+   **URL:** https://pubs.aip.org/aip/adv/article/14/6/065306/3295871/State-of-the-art-in-energy-consumption-using-deep
+   **Summary:** This is why it is crucial to forecast energy consumption. In this study, four deep learning models, i.e., Long Short-Term Memory (LSTM), stacked ...
+   **Date:** Jun 4, 2024
+
+7. **Title:** Energy-based model - Wikipedia
+   **URL:** https://en.wikipedia.org/wiki/Energy-based_model
+   **Summary:** An EBM learns the characteristics of a target dataset and generates a similar but larger dataset. EBMs detect the latent variables of a dataset and generate new ...
+   **Date:** 
+
+8. **Title:** Measuring the Energy Consumption and Efficiency of Deep Neural ...
+   **URL:** https://arxiv.org/html/2403.08151v1
+   **Summary:** This study investigates the actual energy consumption, as measured by node-level watt-meters, of training various fully connected neural network architectures.
+   **Date:** Mar 13, 2024
